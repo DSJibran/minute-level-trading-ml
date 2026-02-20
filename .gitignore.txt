@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+*.csv
+*.pkl
+*.model
+*.zip
